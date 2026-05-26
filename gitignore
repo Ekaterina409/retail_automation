@@ -1,0 +1,5 @@
+sales.db
+__pycache__/
+*.pyc
+*.log
+img/
